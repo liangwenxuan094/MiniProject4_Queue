@@ -2,7 +2,7 @@
 #define QUEUE_H
 class Queue {
 public:
-    static const int CAP = 10;   // maximum capacity
+    static const int CAP = 10;  // maximum capacity
     Queue();                    // constructor initializes empty queue
     bool enqueue(int x);        // insert element at rear
     bool dequeue();             // remove element from front

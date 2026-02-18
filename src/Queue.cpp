@@ -14,12 +14,12 @@ bool Queue::enqueue(int x) {
     r = (r + 1) % CAP;
     cnt++;
     return true;}
-bool Queue::dequeue() {
+bool Queue::dequeue(){
     if (isEmpty()) return false;
     f = (f + 1) % CAP;
     cnt--;
     return true;}
-bool Queue::front(int &out) {
+bool Queue::front(int &out){
     if (isEmpty()) return false;
     out = arr[f];
     return true;}

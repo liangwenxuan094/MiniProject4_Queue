@@ -1,13 +1,13 @@
 # MiniP2 Circular Queue
-## Build
+# Build
 g++ -std=c++17 main.cpp Queue.cpp -o app
-## Run
+# Run
 ./app
-## File Structure
-Queue.h : class declaration
-Queue.cpp : implementation
-main.cpp : interactive menu
-## Example Usage
+# File Structure
+Queue.h: class declaration
+Queue.cpp: implementation
+main.cpp: interactive menu
+# Example Usage
 1 Enqueue  
 2 Dequeue  
 3 Peek  

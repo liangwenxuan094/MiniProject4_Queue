@@ -22,6 +22,6 @@ int main() {
         else if (choice == 4) {
             cout << "Size: " << q.size() << "\n"; } 
         else if (choice == 5) {
-            break; } }
+            break; }}
     return 0;
 }
